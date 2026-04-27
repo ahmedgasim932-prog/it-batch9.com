@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كلية الجزيرة | بوابة الدفعة التاسعة IT</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#020617] text-white">
+
+    <nav class="navbar fixed w-full z-50 px-6 py-4 shadow-2xl border-b border-white/5">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <div class="it-brand">IT</div>
+                <div>
+                    <p class="text-[10px] font-bold text-sky-400">كلية الجزيرة للعلوم الطبية والتكنولوجيا</p>
+                    <h1 class="text-white font-black text-lg italic">الدفعة التاسعة</h1>
+                </div>
+            </div>
+            <a href="#courses" class="bg-sky-600 px-4 py-2 rounded-xl text-xs font-bold hover:scale-105 transition">المكتبة البرمجية</a>
+        </div>
+    </nav>
+
+    <header class="pt-40 pb-20 px-6 text-center">
+        <h1 class="text-4xl md:text-6xl font-black mb-4 leading-tight">بوابة <span class="text-sky-500">الدفعة التاسعة</span> الأكاديمية</h1>
+        <p class="text-gray-400 italic">"حاجة بسيطة مننا.. والتقيل قدام"</p>
+    </header>
+
+    <section id="courses" class="py-12 px-6 max-w-7xl mx-auto">
+        <h2 class="section-title">المسارات التعليمية بالعربي 📚</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            
+            <script>
+                const courses = [
+                    { title: "لغة ++C الشاملة", yt: "https://www.youtube.com/playlist?list=PLDoPjvoNmBAwy-rS6WKudwVeb_x63EzgS", pdf: "https://www.kutub.info/library/book/6548", img: "vLnPwxZdW4Y" },
+                    { title: "تعلم Python من الصفر", yt: "https://www.youtube.com/playlist?list=PLDoPjvoNmBAyE_gei5dSy8qeBCSuQxeon", pdf: "https://www.kutub.info/library/book/23844", img: "mvZHDpCHphk" },
+                    { title: "لغة Java للمبتدئين", yt: "https://www.youtube.com/playlist?list=PLDoPjvoNmBAzH72MTP7Vatn8onBWl-Q_s", pdf: "https://www.kutub.info/library/book/14022", img: "M3E6I_fS-nQ" },
+                    { title: "تطوير الويب HTML/CSS", yt: "https://www.youtube.com/playlist?list=PLDoPjvoNmBAw_t29hbxu3Zl9E7EOfZshP", pdf: "https://www.kutub.info/library/book/25298", img: "6mbwJ2xhgzM" },
+                    { title: "قواعد البيانات SQL", yt: "https://www.youtube.com/playlist?list=PLDoPjvoNmBAz60o0Y_ZpS2idO-YFfA38o", pdf: "https://www.kutub.info/library/book/15863", img: "HXV3zeQKqGY" },
+                    { title: "لغة JavaScript", yt: "https://www.youtube.com/playlist?list=PLDoPjvoNmBAx3kiZ1AgWbi8-M28V_H0fP", pdf: "https://www.kutub.info/library/book/23307", img: "P19M6YF_v64" },
+                    { title: "الأمن السيبراني", yt: "https://www.youtube.com/playlist?list=PL1Yp7P0Xy3iWj6zE9t9N0Z9I9-Y2-O06n", pdf: "https://www.kutub.info/library/book/16812", img: "nzZPh4pS_98" },
+                    { title: "الشبكات CCNA", yt: "https://www.youtube.com/playlist?list=PLIhvC56v63IJVXvS6v9u4T1i265bH_mXn", pdf: "https://www.kutub.info/library/book/11545", img: "j7mS0XUqI_Y" },
+                    { title: "نظام Linux", yt: "https://www.youtube.com/playlist?list=PLDoPjvoNmBAy0p97OqS_h-o2PrU4W1GfN", pdf: "https://www.kutub.info/library/book/5613", img: "wBp0Rb-ZJak" },
+                    { title: "برمجة تطبيقات Flutter", yt: "https://www.youtube.com/playlist?list=PL93xoRtvntRWK9Z5u_95j8uX9f0L2zYl3", pdf: "https://www.kutub.info/library/book/25672", img: "VPvVD8t02U8" },
+                    { title: "خوارزميات وData Structures", yt: "https://www.youtube.com/playlist?list=PLDoPjvoNmBAyjjV9p7mH_N4vIsc9L5jTo", pdf: "https://www.kutub.info/library/book/23118", img: "0p_m66rO1pA" },
+                    { title: "تصميم UI/UX (Figma)", yt: "https://www.youtube.com/playlist?list=PLBf9yvEqK6ZqZ9E_j_C3Vp_H3y9L-n05h", pdf: "https://www.kutub.info/library/book/24911", img: "jwCmYI5InSg" }
+                ];
+
+                document.write(courses.map(c => `
+                    <div class="course-card">
+                        <img src="https://img.youtube.com/vi/${c.img}/hqdefault.jpg" alt="${c.title}">
+                        <div class="p-4 text-center">
+                            <h3 class="font-bold text-sm mb-4 truncate">${c.title}</h3>
+                            <div class="flex gap-2 justify-center">
+                                <a href="${c.yt}" target="_blank" class="action-btn bg-red-600"><i class="fab fa-youtube"></i></a>
+                                <a href="${c.pdf}" target="_blank" class="action-btn bg-slate-700 text-[10px] flex-1 flex items-center justify-center">كتاب PDF بالعربي</a>
+                            </div>
+                        </div>
+                    </div>
+                `).join(''));
+            </script>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-slate-900/50">
+        <div class="flex flex-wrap justify-center gap-16 max-w-5xl mx-auto">
+            
+            <div class="text-center group">
+                <div class="avatar-ring border-sky-500">
+                    <img src="ali.jpeg" alt="علي مؤتمن" class="avatar-img">
+                </div>
+                <h3 class="text-2xl font-black mt-6 italic">علي مؤتمن</h3>
+                <p class="text-sky-500 text-sm font-bold mb-4 uppercase italic">رئيس الرابطة</p>
+                <a href="https://wa.me/249113313601" target="_blank" class="wa-icon-btn shadow-sky-500/20 hover:scale-110 transition">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+
+            <div class="text-center group">
+                <div class="avatar-ring border-indigo-500">
+                    <img src="ahmed.jpeg" alt="أحمد قاسم" class="avatar-img">
+                </div>
+                <h3 class="text-2xl font-black mt-6 italic">أحمد قاسم</h3>
+                <p class="text-indigo-400 text-sm font-bold mb-4 uppercase italic">الأمين العام</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="py-10 text-center opacity-40">
+        <p class="text-[10px] font-black italic tracking-[5px]">( حاجة بسيطة مننا التقيل قدام )</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+body { font-family: 'Cairo', sans-serif; scroll-behavior: smooth; overflow-x: hidden; }
+
+.navbar { background: rgba(2, 6, 23, 0.95); backdrop-filter: blur(10px); }
+
+.it-brand {
+    background: linear-gradient(135deg, #0ea5e9, #6366f1);
+    color: white; width: 45px; height: 45px;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 900; border-radius: 12px;
+}
+
+.section-title {
+    font-size: 1.5rem; font-weight: 900; color: #38bdf8;
+    margin-bottom: 2.5rem; border-right: 5px solid #38bdf8; padding-right: 15px;
+}
+
+.course-card {
+    background: #0f172a; border-radius: 20px; overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.05); transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.course-card:hover { transform: translateY(-8px); border-color: #38bdf8; }
+
+.course-card img { width: 100%; height: 150px; object-fit: cover; }
+
+.action-btn {
+    padding: 8px 10px; border-radius: 10px; font-weight: bold;
+    color: white; transition: 0.2s;
+}
+
+/* تنسيق الصور الدائري الاحترافي لتركيز الوجه */
+.avatar-ring {
+    width: 210px; height: 210px; margin: 0 auto;
+    border-radius: 50%; border: 5px solid; padding: 5px;
+    overflow: hidden; background: #1e293b;
+}
+
+.avatar-img {
+    width: 100%; height: 100%; border-radius: 50%;
+    object-fit: cover; object-position: center top; /* تضمن ظهور الرأس والوجه بوضوح */
+}
+
+.wa-icon-btn {
+    display: inline-flex; width: 45px; height: 45px;
+    background: #25D366; color: white; border-radius: 50%;
+    align-items: center; justify-content: center; font-size: 1.3rem;
+}
